@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>All done</title>
+    <link rel="stylesheet" href="../style/default.css">
+    <style>
+        .scene {
+            position: relative;
+            width: 100vw;
+            height: calc(100vh - 60px); /* adjust for banner + header */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .environment {
+            position: absolute;
+            margin-top:80px;
+            top: 50%;
+            left: 50%;
+            width: 400px;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+        }
+
+        .frog {
+            position: absolute;
+            margin-top: 130px;
+            top: 55%;
+            left: 50%;
+            width: 200px;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+        }
+
+        .outfit {
+            position: absolute;
+            margin-top: 70px;
+            top: 55%;
+            left: 54%;
+            width: 120px;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">
+        <a href="../index.html"> PRETTY FROG STUDIO!</a>
+    </div>
+    <h1 class="background-heading">Looks great!</h1>
+    <div class="scene" id="scene">
+        <img id="environmentImage" class="environment" src="" alt="Environment" />
+        <img id="frogImage" class="frog" src="" alt="Frog">
+        <img id="outfitImage" class="outfit" src="" alt="Outfit">
+    </div>
+
+    <script src="../scripts/result.js"></script>
+</body>
+</html>

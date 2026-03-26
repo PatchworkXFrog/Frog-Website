@@ -1,0 +1,120 @@
+﻿body {
+    background-color: pink;
+    background-image: url('images/animatedStars.gif');
+    margin: 0;
+    padding: 0;
+    background-image: url('../images/animatedStars.gif');
+    background-repeat: repeat;
+    background-size: 300px 300px;
+    background-position: top left;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    color: orange;
+    background: white;
+    border-radius: 10px;
+}
+
+.top-banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 4;
+    width: 100%;
+    background-color: white;
+    padding: 15px 0;
+    text-align: center;
+    word-spacing: -2px;
+    font-size: 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+    .top-banner a {
+        color: orange;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+        .top-banner a:hover {
+            color: pink;
+        }
+
+.background-heading {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.card-grid {
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 0.9rem;
+    margin-top: 4rem;
+    flex-wrap: wrap;
+}
+
+h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: white;
+    border-radius: 10px;
+    color: orange;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 200;
+}
+
+.selectable-heading {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+    .selectable-heading:hover {
+        color: deepskyblue;
+    }
+
+    .selectable-heading.selected {
+        color: deepskyblue;
+    }
+
+.card {
+    padding: 0.9rem;
+    border-radius: 10px;
+    width: 200px;
+}
+
+    .card img {
+        background-color: white;
+        width: 100%;
+        border-radius: 10px;
+    }
+#nextButton {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 16px 32px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+
+    #nextButton:hover {
+        background-color: #0056b3;
+    }
